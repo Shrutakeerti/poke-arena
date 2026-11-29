@@ -3,3 +3,4 @@ sprites/*.png
 sprites/*.webp
 .DS_Store
 node_modules/
+demo/*.mp4
