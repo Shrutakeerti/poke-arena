@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Squad settings</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:520px;margin:40px auto;padding:0 16px;color:#2a2036}
+input{width:100%;padding:10px;margin:4px 0 14px;border:2px solid #e3dcf5;border-radius:10px;font-size:14px;box-sizing:border-box}
+button{background:#6f4cff;color:#fff;border:0;border-radius:999px;padding:10px 22px;font-weight:700;cursor:pointer}
+h3{margin:22px 0 4px}small{color:#6b617c}
+#sprites small{margin-left:10px;color:#6b617c}#sprites .r{display:flex;align-items:center;gap:10px;margin:6px 0}#sprites img{width:44px;height:44px;object-fit:contain;image-rendering:pixelated;background:#f3effc;border-radius:10px}#sprites button{padding:5px 12px;font-size:12px}
+.ag{border-left:4px solid var(--c);padding-left:10px;margin-bottom:6px}
+</style></head>
+<body>
+<h2>⚡🔥💧🔮 Squad settings</h2>
+<label>Groq API key</label>
+<input id="key" type="password" placeholder="gsk_...">
+<label>Default model <small>(console.groq.com/docs/models)</small></label>
+<input id="model" placeholder="llama-3.3-70b-versatile">
+<label>Links Pikachu scouts per crawl</label>
+<input id="crawl" type="number" min="1" max="12" placeholder="8">
+<h3>Per-agent model <small>(optional override)</small></h3>
+<div id="agents"></div>
+<h3>Sprites <small>(from a link or a file – GIF, PNG, WebP)</small></h3>
+<div id="sprites"></div>
+<button id="save">Save</button> <span id="ok"></span>
+<p><small>Everything is stored only in this browser and sent only to api.groq.com.</small></p>
+<script src="agents.js"></script>
+<script src="options.js"></script>
+</body></html>

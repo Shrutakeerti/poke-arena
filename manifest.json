@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Ash's Squad – 4 Pokémon AI Agents",
+  "version": "2.0.0",
+  "description": "Pikachu, Charizard, Greninja and Lucario roam any page as four specialised AI agents: scout, analyse, extract, advise.",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "scripts": ["agents.js", "background.js"] },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["agents.js", "creature.js", "ui.js", "main.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [{ "resources": ["sprites/*"], "matches": ["<all_urls>"] }],
+  "action": { "default_title": "Show or hide the squad" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "browser_specific_settings": { "gecko": { "id": "ash-squad@example.local" } }
+}
